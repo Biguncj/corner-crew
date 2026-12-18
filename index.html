@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Corner Crew</title>
+<meta name="apple-mobile-web-app-title" content="Corner Crew">
+<meta name="application-name" content="Corner Crew">
+<meta name="theme-color" content="#3a2418">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<script>
+  // The Corner Crew app (Google Apps Script). Change this if the app link ever changes.
+  var APP = 'https://script.google.com/a/macros/stjosephutah.com/s/AKfycbyszR4rE68Sy5n_pOxYRnwBUDXqZu89ETzkmy14uGfACeEQL9LvXkspUd2g8z5cX_YlFg/exec';
+  // Opened from the home-screen icon (?go=1): go straight to the app.
+  if (/[?&]go=1/.test(location.search)) location.replace(APP);
+</script>
+<style>
+  body{margin:0;min-height:100vh;display:grid;place-items:center;background:#3a2418;color:#fff;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
+  img{width:120px;height:120px;border-radius:26px}
+  h1{font-size:34px;margin:14px 0 4px}
+  p{margin:0 0 22px;color:#f3d9c4}
+  a.btn{display:inline-block;background:#ff7a1a;color:#2a1205;font-weight:700;text-decoration:none;padding:14px 28px;border-radius:14px;font-size:18px}
+  .how{margin-top:28px;font-size:14px;color:#f3d9c4;max-width:320px}
+  .how b{color:#fff}
+</style>
+</head>
+<body>
+<main>
+  <img src="icon-192.png" alt="">
+  <h1>Corner Crew</h1>
+  <p>Joe's Corner shifts and free coffee</p>
+  <a class="btn" id="open" href="#">Open Corner Crew</a>
+  <div class="how">
+    <b>Put it on your home screen</b><br>
+    iPhone (Safari): Share ⬆️ → Add to Home Screen<br>
+    Android (Chrome): ⋮ → Add to Home screen
+  </div>
+</main>
+<script>
+  document.getElementById('open').href = APP;
+  // So the home-screen icon (added from this page) opens the app directly.
+  try { history.replaceState(null, '', location.pathname + '?go=1'); } catch (e) {}
+</script>
+</body>
+</html>
